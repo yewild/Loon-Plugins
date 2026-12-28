@@ -1,7 +1,7 @@
 // 铁路12306 去广告脚本（Wild 自用）
 // 两条线：
 // 1. ad.12306.cn/ad/ser/getAdList —— 开屏与应用内各广告位，本地秒回空广告；
-//    开屏位 placementNo=0007 回假素材并把 skipTime 压到 1 秒，避免白页久等。
+//    开屏位 placementNo=0007 回假素材并把 skipTime 压到 0 秒，避免白页久等。
 // 2. mobile.12306.cn/otsmobile/app/mgs/mgw.htm —— 只掐首页运营数据
 //    (operation-type = com.cars.otsmobile.newHomePageBussData)，
 //    其他购票、订单请求原样放行。
@@ -17,10 +17,10 @@ if (url.indexOf("/ad/ser/getAdList") !== -1) {
 
   let body;
   if (placementNo === "0007") {
-    // 开屏位：假素材（图片地址无效，不会去加载）+ 倒计时 1 秒
+    // 开屏位：假素材（图片地址无效，不会去加载）+ 倒计时 0 秒
     body = JSON.stringify({
       materialsList: [{ billMaterialsId: "1", filePath: "#", creativeType: 1 }],
-      advertParam: { skipTime: 1 }
+      advertParam: { skipTime: 0 }
     });
   } else if (placementNo === "G0054") {
     body = JSON.stringify({ code: "00", materialsList: [{}] });

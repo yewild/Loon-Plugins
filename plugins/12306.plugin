@@ -1,5 +1,5 @@
 #!name = 12306去广告@Wild
-#!desc = 开屏与应用内广告过滤：广告位接口本地秒回空广告、开屏倒计时压到1秒，首页运营数据请求掐断；购票与订单请求不动。
+#!desc = 开屏与应用内广告过滤：广告位接口本地秒回空广告、开屏倒计时压到0秒，首页运营数据请求掐断；购票与订单请求不动。
 #!author = Wild
 #!homepage = https://github.com/yewild/Loon-Plugins
 #!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/05/62/ad056221-9f87-c034-ce27-00c21a921bf3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg
