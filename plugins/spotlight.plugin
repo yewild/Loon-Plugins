@@ -13,8 +13,8 @@ DOMAIN,gspe35-ssl.ls.apple.com,SG
 DOMAIN,gsp-ssl.ls.apple.com,SG
 # Siri 建议 / 聚焦搜索配置与搜索请求：走海外节点
 DOMAIN-SUFFIX,smoot.apple.com,SG
-# 国内版配置下发直接掐断，防止把已激活的海外配置刷回国内版
-DOMAIN,api.smoot.apple.cn,REJECT
+# 国内版配置域名也走海外节点，避免掐断导致 bag 配置拉不到
+DOMAIN,api.smoot.apple.cn,SG
 # 中文 Siri 核心域名保持直连，避免 Siri 报错
 DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
 DOMAIN-SUFFIX,siri.apple.com,DIRECT
