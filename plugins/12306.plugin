@@ -1,4 +1,4 @@
-#!name = 12306去广告@Wild
+#!name = 12306去广告
 #!desc = 开屏与应用内广告过滤：广告位接口本地秒回空广告、开屏倒计时压到0秒，首页运营数据请求掐断；购票与订单请求不动。
 #!author = Wild
 #!homepage = https://github.com/yewild/Loon-Plugins
@@ -10,8 +10,8 @@
 DOMAIN,ad.12306.cn,DIRECT
 
 [Script]
-http-request ^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/12306.js, requires-body=true, timeout=10, tag=12306去广告@Wild
-http-request ^https?:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/12306.js, timeout=10, tag=12306首页运营@Wild
+http-request ^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/12306.js, requires-body=true, timeout=10, tag=12306去广告
+http-request ^https?:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/12306.js, timeout=10, tag=12306首页运营
 
 [MitM]
 hostname = ad.12306.cn, mobile.12306.cn
