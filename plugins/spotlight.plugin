@@ -1,0 +1,18 @@
+#!name = 聚焦搜索 Siri资料@Wild
+#!desc = 零 MitM 分流版：地区检测与 Siri 建议配置走海外节点，中文 Siri 保持直连，阻断国内版配置下发。不解密、不改写，避免证书固定导致 Spotlight 报错。
+#!author = Wild
+#!homepage = https://github.com/yewild/Loon-Plugins
+#!date = 2026-12-29
+#!tag = Siri
+
+[Rule]
+# 地区检测与设备配置：走海外节点，让系统判定为非 CN 地区
+DOMAIN,gspe1-ssl.ls.apple.com,US
+DOMAIN,configuration.ls.apple.com,US
+# Siri 建议 / 聚焦搜索配置与搜索请求：走海外节点
+DOMAIN-SUFFIX,smoot.apple.com,US
+# 国内版配置下发直接掐断，防止把已激活的海外配置刷回国内版
+DOMAIN,api.smoot.apple.cn,REJECT
+# 中文 Siri 核心域名保持直连，避免 Siri 报错
+DOMAIN-SUFFIX,guzzoni.apple.com,DIRECT
+DOMAIN-SUFFIX,siri.apple.com,DIRECT
