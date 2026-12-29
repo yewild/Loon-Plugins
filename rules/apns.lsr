@@ -1,6 +1,6 @@
 # APNs
-# 苹果推送走代理，策略在 Loon 远程规则处设为 Apple Push 组，须排在 apple.lsr 前面
-# IP 段为 Apple 官方公布的推送地址段
+# Apple push via proxy; set policy to Apple Push group in Loon, must stay before apple.lsr
+# IP ranges are Apple official push ranges
 DOMAIN-SUFFIX,push.apple.com
 IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve
