@@ -1,0 +1,58 @@
+# 字节去广告@Wild
+# 红果短剧 + 番茄小说合并规则，策略在 Loon 远程规则处设为 REJECT
+# 来源：红果部分整理自 kiki0-zz/QX_rules，番茄部分为可莉插件规则 footprint 对照整理
+# 穿山甲 / Pangle 广告
+DOMAIN-KEYWORD,pangolin
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-toutiao1.com
+DOMAIN-SUFFIX,pangle.io
+# 字节广告素材与跳转
+DOMAIN-KEYWORD,-ad-sign.byteimg.com
+DOMAIN,ad.toutiao.com
+DOMAIN,zlink.ugsdk.cn
+DOMAIN-KEYWORD,reading-ad
+DOMAIN-KEYWORD,qznovelvod-ad
+# 字节广告 API 子域 ads0~ads9
+DOMAIN-KEYWORD,ads0-normal
+DOMAIN-KEYWORD,ads1-normal
+DOMAIN-KEYWORD,ads2-normal
+DOMAIN-KEYWORD,ads3-normal
+DOMAIN-KEYWORD,ads4-normal
+DOMAIN-KEYWORD,ads5-normal
+DOMAIN-KEYWORD,ads6-normal
+DOMAIN-KEYWORD,ads7-normal
+DOMAIN-KEYWORD,ads8-normal
+DOMAIN-KEYWORD,ads9-normal
+# 番茄小说日志、埋点与清理
+DOMAIN,mon.toutiaocloud.net
+DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com
+DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com
+DOMAIN,p3-developer.bytemaimg.com
+DOMAIN,webcast-open.douyin.com
+DOMAIN,p11-webcast-sign.douyinpic.com
+DOMAIN,p3-webcast-sign.douyinpic.com
+DOMAIN,log3-applog.fqnovel.com
+DOMAIN,log5-applog.fqnovel.com
+DOMAIN,mon11-misc-lq.fqnovel.com
+DOMAIN,mon11-misc.fqnovel.com
+DOMAIN,mon3-misc.fqnovel.com
+DOMAIN,rtlog3-applog.fqnovel.com
+DOMAIN,rtlog5-applog.fqnovel.com
+DOMAIN,effect.snssdk.com
+DOMAIN,i.snssdk.com
+DOMAIN,is-lq.snssdk.com
+DOMAIN,is.snssdk.com
+DOMAIN,security.snssdk.com
+DOMAIN,vas.snssdk.com
+DOMAIN,mon.toutiaocloud.com
+DOMAIN,abtest3-misc.zijieapi.com
+DOMAIN,feedback-c.zijieapi.com
+DOMAIN,gecko3.zijieapi.com
+DOMAIN,gecko5.zijieapi.com
+DOMAIN,ma.zijieapi.com
+DOMAIN,minigame3-normal.zijieapi.com
+DOMAIN,minigame5-normal.zijieapi.com
+DOMAIN,mssdk.zijieapi.com
+DOMAIN,timon.zijieapi.com
+DOMAIN,vcs.zijieapi.com
