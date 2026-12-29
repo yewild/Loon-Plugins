@@ -46,8 +46,13 @@ if (url.indexOf("/ad/ser/getAdList") !== -1) {
     }
   }
 
-  if (operationType === "com.cars.otsmobile.newHomePageBussData") {
-    $done(); // 掐断首页运营数据请求
+  const blocked = [
+    "com.cars.otsmobile.newHomePageBussData", // 首页运营数据
+    "integration.activityBanner", // 活动横幅
+    "paySuccBuss.bussEntryShow" // 支付成功页商业推广
+  ];
+  if (blocked.some((t) => operationType.indexOf(t) !== -1)) {
+    $done(); // 掐断运营/广告位请求
   } else {
     $done({}); // 其他请求原样放行
   }
