@@ -5,6 +5,7 @@ Wild 自用。插件在 `plugins/`，脚本在 `scripts/`，规则在 `rules/`�
 | 名称 | 链接 |
 | --- | --- |
 | 12306去广告 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/plugins/12306.plugin |
+| Pinterest去广告 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/plugins/pinterest.plugin |
 | ByteDance Ads | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/bytedance-ads.lsr |
 | Meta | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/meta.lsr |
 | OpenAI | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/openai.lsr |

@@ -1,0 +1,12 @@
+#!name = Pinterest去广告
+#!desc = 移除首页瀑布流与相关推荐中的推广卡片，只解密 api.pinterest.com，零脚本。思路来自 your98k/Rule-Hub。
+#!author = Wild
+#!homepage = https://github.com/yewild/Loon-Plugins
+#!icon = https://raw.githubusercontent.com/your98k/Rule-Hub/main/assets/icons/Pinterest.png
+
+[Rewrite]
+^https://api\.pinterest\.com/v\d/feeds/home/ response-body-json-jq 'if type == "object" and (.data | type) == "array" then .data |= map(select(type != "object" or (.is_promoted | tostring) != "true")) else . end'
+^https://api\.pinterest\.com/v\d/pins/\d+/related/modules/ response-body-json-jq 'if type == "object" and (.data | type) == "array" then .data |= map(select(type != "object" or (.is_promoted | tostring) != "true")) else . end'
+
+[MitM]
+hostname = api.pinterest.com
