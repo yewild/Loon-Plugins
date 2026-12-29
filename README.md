@@ -14,6 +14,8 @@ Wild 自用的 Loon 插件仓库。插件放自己仓库维护，Loon 从这里�
 | --- | --- | --- |
 | 字节去广告@Wild | 红果短剧加番茄小说合并的纯拦截规则（.lsr），在 Loon 远程规则处策略设 REJECT。红果部分整理自 kiki0-zz/QX_rules，番茄部分为可莉插件规则对照整理。 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/bytedance-ads.lsr |
 
+| Meta分流@Wild | Muse / Meta AI 域名分流规则（.lsr），在 Loon 远程规则处策略设 AI 组。整理自 kiki0-zz/QX_rules。 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/meta.lsr |
+
 ## 说明
 
 - 脚本在 `scripts/`，插件文件在 `plugins/`，规则文件在 `rules/`，插件里引用的脚本地址指向本仓库。
