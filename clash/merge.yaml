@@ -128,34 +128,13 @@ rule-providers:
     interval: 86400
     path: ./ruleset/Google.yaml
     url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/google.yaml
-  Gemini:
+  AI:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    path: ./ruleset/Gemini.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/gemini.yaml
-  Claude:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    path: ./ruleset/Claude.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/claude.yaml
-  OpenAI:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    path: ./ruleset/OpenAI.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/openai.yaml
-  Meta:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    path: ./ruleset/Meta.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/meta.yaml
+    path: ./ruleset/AI.yaml
+    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/ai.yaml
 rules:
 - DOMAIN-SUFFIX,steamcontent.com,DIRECT
 - DOMAIN-SUFFIX,steamserver.net,DIRECT
@@ -165,12 +144,9 @@ rules:
 - DOMAIN-SUFFIX,media.st.dl.eccdnx.com,DIRECT
 - DOMAIN-SUFFIX,steampowered.com,Pro
 - DOMAIN-SUFFIX,steamcommunity.com,Pro
+- RULE-SET,AI,AI
 - RULE-SET,Apple,DIRECT
 - RULE-SET,YouTube,YouTube
 - RULE-SET,Google,YouTube
-- RULE-SET,Gemini,AI
-- RULE-SET,Claude,AI
-- RULE-SET,OpenAI,AI
-- RULE-SET,Meta,AI
 - GEOIP,CN,DIRECT
 - MATCH,Pro
