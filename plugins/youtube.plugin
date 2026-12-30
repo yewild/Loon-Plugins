@@ -1,0 +1,47 @@
+# YouTube 去广告（Wild 自用）
+# 插件结构参考 IU19930516YPF/Loon-AdBlock 的 YouTube.lpx（源自 aoomee，2026-12-07），
+# 去广告脚本为 Maasea/sgmodule 的 youtube.response.js，已搬入本仓库 scripts/youtube-response.js 托管。
+# 本地修正：去掉字幕翻译（captionLang 写死 off、无 request 外联脚本），其余功能全保留。
+# 上游更新由每周维护对比 Maasea/IU/fmz200 后同步。需开启 MITM 并信任证书。
+
+#!name=YouTube去广告
+#!desc=去除 YouTube / YouTube Music 广告，底栏按钮精简，无字幕翻译。
+#!author=Wild
+#!homepage=https://github.com/yewild/Loon-Plugins
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/YouTube.png
+#!tag=去广告
+#!date=2026-12-07
+#!loon_version=3.2.1
+
+[Argument]
+blockUpload=switch,true,tag=屏蔽上传按钮
+blockImmersive=switch,false,tag=屏蔽选段按钮
+blockShorts=switch,true,tag=屏蔽Shorts按钮
+debug=switch,false,tag=启用调试模式
+
+[Rewrite]
+^https:\/\/rr[\w-]+\.googlevideo\.com\/initplayback\? reject-dict
+
+[Script]
+# 信息流
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/browse script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube信息流
+
+# 搜索页结果
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/search script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube搜索
+
+# 首页顶部导航菜单、软件dock菜单栏（导航会误杀）
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/guide script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube导航
+
+# 获取配置
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/account\/get_setting script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube配置
+
+# 播放页
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/get_watch script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube播放页
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/next script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube播放页next
+
+# 短视频
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/player\? script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTubePlayer
+http-response ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/reel\/reel_watch_sequence script-path=https://raw.githubusercontent.com/yewild/Loon-Plugins/main/scripts/youtube-response.js, requires-body=true, binary-body-mode=true, timeout=30, argument=["off",{blockUpload},{blockImmersive},{blockShorts},{debug}], tag=YouTube短视频
+
+[MitM]
+hostname = *.googlevideo.com, youtubei.googleapis.com

@@ -6,6 +6,7 @@ Wild 自用。插件在 `plugins/`，脚本在 `scripts/`，规则在 `rules/`�
 | --- | --- |
 | 12306去广告 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/plugins/12306.plugin |
 | Pinterest去广告 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/plugins/pinterest.plugin |
+| YouTube去广告 | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/plugins/youtube.plugin |
 | AI | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/ai.lsr |
 | YouTube | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/youtube.lsr |
 | Apple | https://raw.githubusercontent.com/yewild/Loon-Plugins/main/rules/apple.lsr |
