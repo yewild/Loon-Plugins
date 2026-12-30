@@ -3,20 +3,24 @@
   "description": "Policy group icons",
   "icons": [
     {
-      "name": "YouTube.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/YouTube.png"
+      "name": "CN.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/CN.png"
     },
     {
-      "name": "ApplePush.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/ApplePush.png"
+      "name": "China.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/China.png"
     },
     {
-      "name": "AI.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/AI.png"
+      "name": "HK.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/HK.png"
     },
     {
-      "name": "Pro.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Pro.png"
+      "name": "MO.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MO.png"
+    },
+    {
+      "name": "TW.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TW.png"
     },
     {
       "name": "US.png",
@@ -63,84 +67,64 @@
       "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/SG.png"
     },
     {
-      "name": "TW.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TW.png"
+      "name": "UN.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/UN.png"
     },
     {
-      "name": "HK.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/HK.png"
-    },
-    {
-      "name": "MO.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MO.png"
-    },
-    {
-      "name": "CN.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/CN.png"
-    },
-    {
-      "name": "Apple.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Apple.png"
-    },
-    {
-      "name": "Auto.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Auto.png"
+      "name": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/YouTube.png"
     },
     {
       "name": "Bili.png",
       "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Bili.png"
     },
     {
-      "name": "China.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/China.png"
-    },
-    {
-      "name": "Final.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Final.png"
-    },
-    {
-      "name": "Game.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Game.png"
-    },
-    {
-      "name": "Global.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Global.png"
-    },
-    {
-      "name": "Message.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Message.png"
-    },
-    {
-      "name": "Music.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Music.png"
+      "name": "Netflix.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Netflix.png"
     },
     {
       "name": "Netease.png",
       "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Netease.png"
     },
     {
-      "name": "Netflix.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Netflix.png"
+      "name": "Music.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Music.png"
     },
     {
-      "name": "Piao.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Piao.png"
+      "name": "Game.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Game.png"
     },
     {
-      "name": "Scholar.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Scholar.png"
+      "name": "AI.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/AI.png"
+    },
+    {
+      "name": "Pro.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Pro.png"
+    },
+    {
+      "name": "ApplePush.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/ApplePush.png"
+    },
+    {
+      "name": "Final.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Final.png"
+    },
+    {
+      "name": "Global.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Global.png"
     },
     {
       "name": "Static.png",
       "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Static.png"
     },
     {
-      "name": "Telegram.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Telegram.png"
+      "name": "Scholar.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Scholar.png"
     },
     {
-      "name": "UN.png",
-      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/UN.png"
+      "name": "Piao.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Piao.png"
     },
     {
       "name": "Unicorn.png",
