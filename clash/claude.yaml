@@ -1,0 +1,13 @@
+payload:
+- DOMAIN,cdn.usefathom.com
+- DOMAIN-KEYWORD,anthropic-static
+- DOMAIN-SUFFIX,anthropic.com
+- DOMAIN-SUFFIX,anthropic.sh
+- DOMAIN-SUFFIX,claude.ai
+- DOMAIN-SUFFIX,claude.com
+- DOMAIN-SUFFIX,claudemcpcontent.com
+- DOMAIN-SUFFIX,claudeusercontent.com
+- DOMAIN,servd-anthropic-website.b-cdn.net
+- DOMAIN-SUFFIX,clau.de
+- DOMAIN-SUFFIX,claude.dev
+- DOMAIN-SUFFIX,claudemcpclient.com
