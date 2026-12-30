@@ -1,7 +1,6 @@
 # Clash Verge Rev global Merge overlay, mirrored from Loon default.lcf
 proxy-groups:
   - {name: "YouTube", type: url-test, include-all-proxies: true, filter: "(?i)Residential", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/YouTube.png"}
-  - {name: "Apple Push", type: fallback, proxies: [DIRECT], include-all-proxies: true, exclude-filter: "(?i)(HK|Direct|MO)", interval: 60, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Apple.png"}
   - {name: "AI", type: url-test, include-all-proxies: true, exclude-filter: "(?i)(HK|Direct|MO)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Message.png"}
   - {name: "Pro", type: url-test, include-all-proxies: true, interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Auto.png"}
   - {name: "US", type: url-test, include-all-proxies: true, filter: "(?i)(美|美国|US|America|United|States)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/US.png"}
