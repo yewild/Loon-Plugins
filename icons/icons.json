@@ -1,0 +1,82 @@
+{
+  "name": "Wild Icons",
+  "description": "Policy group icons",
+  "icons": [
+    {
+      "name": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/YouTube.png"
+    },
+    {
+      "name": "ApplePush.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/ApplePush.png"
+    },
+    {
+      "name": "AI.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/AI.png"
+    },
+    {
+      "name": "Pro.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Pro.png"
+    },
+    {
+      "name": "US.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/US.png"
+    },
+    {
+      "name": "UK.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/UK.png"
+    },
+    {
+      "name": "FR.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/FR.png"
+    },
+    {
+      "name": "DE.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/DE.png"
+    },
+    {
+      "name": "NL.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/NL.png"
+    },
+    {
+      "name": "TL.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TL.png"
+    },
+    {
+      "name": "IN.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/IN.png"
+    },
+    {
+      "name": "MY.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MY.png"
+    },
+    {
+      "name": "JP.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/JP.png"
+    },
+    {
+      "name": "KR.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/KR.png"
+    },
+    {
+      "name": "SG.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/SG.png"
+    },
+    {
+      "name": "TW.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TW.png"
+    },
+    {
+      "name": "HK.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/HK.png"
+    },
+    {
+      "name": "MO.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MO.png"
+    },
+    {
+      "name": "CN.png",
+      "url": "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/CN.png"
+    }
+  ]
+}
