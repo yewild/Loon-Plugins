@@ -4,108 +4,108 @@ proxy-groups:
   include-all-proxies: true
   filter: (?i)Residential
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/YouTube.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/YouTube.png
 - name: AI
   type: url-test
   include-all-proxies: true
   exclude-filter: (?i)(HK|Direct|MO)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/AI.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/AI.png
 - name: Pro
   type: url-test
   include-all-proxies: true
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/Pro.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/Pro.png
 - name: US
   type: url-test
   include-all-proxies: true
   filter: (?i)(美|美国|US|America|United|States)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/US.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/US.png
 - name: UK
   type: url-test
   include-all-proxies: true
   filter: (?i)(英|英国|UK|Britain|Kingdom|GB)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/UK.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/UK.png
 - name: FR
   type: url-test
   include-all-proxies: true
   filter: (?i)(法|法国|FR|France|French)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/FR.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/FR.png
 - name: DE
   type: url-test
   include-all-proxies: true
   filter: (?i)(德|德国|DE|Germany|German)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/DE.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/DE.png
 - name: NL
   type: url-test
   include-all-proxies: true
   filter: (?i)(荷|荷兰|NL|Netherlands|Dutch)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/NL.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/NL.png
 - name: TL
   type: url-test
   include-all-proxies: true
   filter: (?i)(立|立陶宛|LT|Lithuania)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TL.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/TL.png
 - name: IN
   type: url-test
   include-all-proxies: true
   filter: (?i)(印|印度|IN|India)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/IN.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/IN.png
 - name: MY
   type: url-test
   include-all-proxies: true
   filter: (?i)(马|马来|马来西亚|MY|Malaysia)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MY.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/MY.png
 - name: JP
   type: url-test
   include-all-proxies: true
   filter: (?i)(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/JP.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/JP.png
 - name: KR
   type: url-test
   include-all-proxies: true
   filter: (?i)(KR|Korea|KOR|首尔|韩|韓)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/KR.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/KR.png
 - name: SG
   type: url-test
   include-all-proxies: true
   filter: (?i)(新加坡|坡|狮城|SG|Singapore)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/SG.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/SG.png
 - name: TW
   type: url-test
   include-all-proxies: true
   filter: (?i)^(?!.*direct).*(台|TW|Tai).*
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/TW.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/TW.png
 - name: HK
   type: url-test
   include-all-proxies: true
   filter: (?i)^(?!.*direct).*(港|HK|Hong).*
   url: http://cp.cloudflare.com/generate_204
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/HK.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/HK.png
 - name: MO
   type: url-test
   include-all-proxies: true
   filter: (?i)(澳|澳门|MO|Macau|Macao)
   interval: 600
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/MO.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/MO.png
 - name: CN
   type: select
   proxies:
   - DIRECT
-  icon: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/icons/CN.png
+  icon: https://raw.githubusercontent.com/yewild/Proxy/main/icons/CN.png
 rule-providers:
   Apple:
     type: http
@@ -113,21 +113,21 @@ rule-providers:
     format: yaml
     interval: 86400
     path: ./ruleset/Apple.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/apple.yaml
+    url: https://raw.githubusercontent.com/yewild/Proxy/main/clash/apple.yaml
   YouTube:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
     path: ./ruleset/YouTube.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/youtube.yaml
+    url: https://raw.githubusercontent.com/yewild/Proxy/main/clash/youtube.yaml
   AI:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
     path: ./ruleset/AI.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/ai.yaml
+    url: https://raw.githubusercontent.com/yewild/Proxy/main/clash/ai.yaml
 rules:
 - DOMAIN-SUFFIX,steamcontent.com,DIRECT
 - DOMAIN-SUFFIX,steamserver.net,DIRECT

@@ -1,7 +1,7 @@
 #!name = Pinterest去广告
 #!desc = 移除首页瀑布流与相关推荐中的推广卡片，只解密 api.pinterest.com，零脚本。思路来自 your98k/Rule-Hub。
 #!author = Wild
-#!homepage = https://github.com/yewild/Loon-Plugins
+#!homepage = https://github.com/yewild/Proxy
 #!icon = https://raw.githubusercontent.com/your98k/Rule-Hub/main/assets/icons/Pinterest.png
 
 [Rewrite]
