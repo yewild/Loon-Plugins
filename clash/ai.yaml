@@ -81,6 +81,14 @@ payload:
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaivm.com
