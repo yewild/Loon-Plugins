@@ -121,13 +121,6 @@ rule-providers:
     interval: 86400
     path: ./ruleset/YouTube.yaml
     url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/youtube.yaml
-  Google:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    path: ./ruleset/Google.yaml
-    url: https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/google.yaml
   AI:
     type: http
     behavior: classical
@@ -147,6 +140,5 @@ rules:
 - RULE-SET,AI,AI
 - RULE-SET,Apple,DIRECT
 - RULE-SET,YouTube,YouTube
-- RULE-SET,Google,YouTube
 - GEOIP,CN,DIRECT
 - MATCH,Pro
