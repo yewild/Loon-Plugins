@@ -1,27 +1,33 @@
-# Clash Verge Rev global Merge overlay, synced with Loon rules
+# Clash Verge Rev global Merge overlay, mirrored from Loon default.lcf
 proxy-groups:
-  - name: "AI"
-    type: url-test
-    include-all-proxies: true
-    exclude-filter: "(?i)(综合|剩余|套餐|com|公告|地址|港|hk|hongkong|hong kong|mo|direct)"
-    icon: https://raw.githubusercontent.com/Orz-3/face/master/Global.png
-  - name: "YouTube"
-    type: url-test
-    include-all-proxies: true
-    exclude-filter: "(?i)(direct|综合|剩余|套餐|com|公告|地址)"
-  - name: "Auto"
-    type: url-test
-    include-all-proxies: true
-    exclude-filter: "(?i)(direct|综合|剩余|套餐|com|公告|地址)"
-    icon: https://raw.githubusercontent.com/Orz-3/face/master/Auto.png
+  - {name: "YouTube", type: url-test, include-all-proxies: true, filter: "(?i)Residential", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/YouTube.png"}
+  - {name: "Apple Push", type: fallback, proxies: [DIRECT], include-all-proxies: true, exclude-filter: "(?i)(HK|Direct|MO)", interval: 60, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Apple.png"}
+  - {name: "AI", type: url-test, include-all-proxies: true, exclude-filter: "(?i)(HK|Direct|MO)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Message.png"}
+  - {name: "Pro", type: url-test, include-all-proxies: true, interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/Auto.png"}
+  - {name: "US", type: url-test, include-all-proxies: true, filter: "(?i)(美|美国|US|America|United|States)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/US.png"}
+  - {name: "UK", type: url-test, include-all-proxies: true, filter: "(?i)(英|英国|UK|Britain|Kingdom|GB)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UK.png"}
+  - {name: "FR", type: url-test, include-all-proxies: true, filter: "(?i)(法|法国|FR|France|French)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "DE", type: url-test, include-all-proxies: true, filter: "(?i)(德|德国|DE|Germany|German)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "NL", type: url-test, include-all-proxies: true, filter: "(?i)(荷|荷兰|NL|Netherlands|Dutch)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "TL", type: url-test, include-all-proxies: true, filter: "(?i)(立|立陶宛|LT|Lithuania)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "IN", type: url-test, include-all-proxies: true, filter: "(?i)(印|印度|IN|India)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "MY", type: url-test, include-all-proxies: true, filter: "(?i)(马|马来|马来西亚|MY|Malaysia)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/UN.png"}
+  - {name: "JP", type: url-test, include-all-proxies: true, filter: "(?i)(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/JP.png"}
+  - {name: "KR", type: url-test, include-all-proxies: true, filter: "(?i)(KR|Korea|KOR|首尔|韩|韓)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/KR.png"}
+  - {name: "SG", type: url-test, include-all-proxies: true, filter: "(?i)(新加坡|坡|狮城|SG|Singapore)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/SG.png"}
+  - {name: "TW", type: url-test, include-all-proxies: true, filter: "(?i)^(?!.*direct).*(台|TW|Tai).*", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/TW.png"}
+  - {name: "HK", type: url-test, include-all-proxies: true, filter: "(?i)^(?!.*direct).*(港|HK|Hong).*", url: "http://cp.cloudflare.com/generate_204", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/HK.png"}
+  - {name: "MO", type: url-test, include-all-proxies: true, filter: "(?i)(澳|澳门|MO|Macau|Macao)", interval: 600, icon: "https://raw.githubusercontent.com/Orz-3/face/master/MO.png"}
+  - {name: "CN", type: select, proxies: [DIRECT], icon: "https://raw.githubusercontent.com/Orz-3/face/master/CN.png"}
 rule-providers:
-  Meta: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Meta.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/meta.yaml"}
-  OpenAI: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/OpenAI.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/openai.yaml"}
-  Claude: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Claude.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/claude.yaml"}
-  Gemini: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Gemini.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/gemini.yaml"}
+  APNs: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/APNs.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/apns.yaml"}
+  Apple: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Apple.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/apple.yaml"}
   YouTube: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/YouTube.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/youtube.yaml"}
   Google: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Google.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/google.yaml"}
-  Apple: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Apple.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/apple.yaml"}
+  Gemini: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Gemini.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/gemini.yaml"}
+  Claude: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Claude.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/claude.yaml"}
+  OpenAI: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/OpenAI.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/openai.yaml"}
+  Meta: {type: http, behavior: classical, format: yaml, interval: 86400, path: ./ruleset/Meta.yaml, url: "https://raw.githubusercontent.com/yewild/Loon-Plugins/main/clash/meta.yaml"}
 rules:
   - DOMAIN-SUFFIX,steamcontent.com,DIRECT
   - DOMAIN-SUFFIX,steamserver.net,DIRECT
@@ -29,14 +35,15 @@ rules:
   - DOMAIN,xz.pphimalayanrt.com,DIRECT
   - DOMAIN-SUFFIX,hsar.steampowered.com.8686c.com,DIRECT
   - DOMAIN-SUFFIX,media.st.dl.eccdnx.com,DIRECT
-  - DOMAIN-SUFFIX,steampowered.com,Auto
-  - DOMAIN-SUFFIX,steamcommunity.com,Auto
-  - RULE-SET,Meta,AI
-  - RULE-SET,OpenAI,AI
-  - RULE-SET,Claude,AI
-  - RULE-SET,Gemini,AI
+  - DOMAIN-SUFFIX,steampowered.com,Pro
+  - DOMAIN-SUFFIX,steamcommunity.com,Pro
+  - RULE-SET,APNs,Apple Push
+  - RULE-SET,Apple,DIRECT
   - RULE-SET,YouTube,YouTube
   - RULE-SET,Google,YouTube
-  - RULE-SET,Apple,DIRECT
+  - RULE-SET,Gemini,AI
+  - RULE-SET,Claude,AI
+  - RULE-SET,OpenAI,AI
+  - RULE-SET,Meta,AI
   - GEOIP,CN,DIRECT
-  - MATCH,Auto
+  - MATCH,Pro
