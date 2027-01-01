@@ -1,7 +1,9 @@
-#!name=Ctrip
-#!desc=Remove Ctrip splash ads (tripAds) and ad tracking. Extracted from fmz200 blockAds.
-#!author=Wild
-#!homepage=https://github.com/yewild/Proxy
+#!name = 携程去广告
+#!desc = 去开屏广告与广告追踪，只解密 m.ctrip.com。摘自 fmz200 合集携程段。
+#!author = Wild
+#!homepage = https://github.com/yewild/Proxy
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6a/23/156a235e-ee45-e4da-4c02-abaddfd11a8d/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg
+#!tag = 去广告
 
 [Rule]
 DOMAIN,ma-adx.ctrip.com,REJECT

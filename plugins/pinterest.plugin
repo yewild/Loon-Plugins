@@ -2,7 +2,7 @@
 #!desc = 移除首页瀑布流与相关推荐中的推广卡片，只解密 api.pinterest.com，零脚本。思路来自 your98k/Rule-Hub。
 #!author = Wild
 #!homepage = https://github.com/yewild/Proxy
-#!icon = https://raw.githubusercontent.com/your98k/Rule-Hub/main/assets/icons/Pinterest.png
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/f3/be/57f3be01-fe71-d500-5b5c-6eaf3fd2abf9/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/256x256bb.jpg
 
 [Rewrite]
 ^https://api\.pinterest\.com/v\d/feeds/home/ response-body-json-jq 'if type == "object" and (.data | type) == "array" then .data |= map(select(type != "object" or (.is_promoted | tostring) != "true")) else . end'
