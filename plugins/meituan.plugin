@@ -1,0 +1,17 @@
+#!name = 美团去广告
+#!desc = 去开屏广告与日志追踪，只解密 wmapi.meituan.com。摘自 fmz200 合集美团段。
+#!author = Wild
+#!homepage = https://github.com/yewild/Proxy
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/b2/01/e7b2016e-198d-84d7-22f4-b48c1e20a586/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/256x256bb.jpg
+#!tag = 去广告
+
+[Rule]
+DOMAIN,report.meituan.com,REJECT
+DOMAIN,analytics.meituan.net,REJECT
+DOMAIN,wmlog.meituan.com,REJECT
+
+[Rewrite]
+^https?:\/\/wmapi\.meituan\.com\/api\/v7\/(loadInfo|openscreen|startpicture)\? url reject-dict
+
+[MitM]
+hostname = wmapi.meituan.com
