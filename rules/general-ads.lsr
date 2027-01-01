@@ -1,0 +1,71 @@
+# General Ads
+# Ad SDK domains, HTTPDNS bypass and QUIC downgrade; set policy to REJECT in Loon. Source: pushwhitecat/loon-plugins
+
+# 1. 字节穿山甲补漏（不含懂车帝专属 4 域，不含 zijieapi 通用监控）
+DOMAIN-SUFFIX,csjplatform.com
+DOMAIN-SUFFIX,gromore.cn
+# 2. 腾讯 / 百度 / 阿里广告联盟补漏（已避开淘宝返利券域名）
+DOMAIN-SUFFIX,klevin.qq.com
+DOMAIN-SUFFIX,ad.qq.com
+DOMAIN-SUFFIX,cpro.baidu.com
+DOMAIN-SUFFIX,dup.baidustatic.com
+DOMAIN-SUFFIX,atanx.alicdn.com
+DOMAIN-SUFFIX,afpmm.alicdn.com
+DOMAIN,ifs.tanx.com
+# 3. 国内中小 App 聚合 / 摇一摇开屏 SDK 补漏
+DOMAIN-SUFFIX,mbridge.com
+DOMAIN-SUFFIX,mintegral.com
+DOMAIN-SUFFIX,mintegral.net
+DOMAIN-SUFFIX,mobvista.com
+DOMAIN-SUFFIX,octopus-ad.com
+DOMAIN-SUFFIX,ad-scope.com
+DOMAIN-SUFFIX,bayescom.cn
+DOMAIN-SUFFIX,e.kuaishou.cn
+# 4. 第三方纯广告监测与归因域补漏
+DOMAIN-SUFFIX,admaster.com.cn
+DOMAIN-SUFFIX,irs01.com
+# 5. 海外 App / 游戏激励视频与程序化 RTB 广告补漏
+DOMAIN-SUFFIX,ironsrc.com
+DOMAIN-SUFFIX,ironsrc.mobi
+DOMAIN-SUFFIX,liftoff.io
+DOMAIN-SUFFIX,bidmachine.io
+DOMAIN-SUFFIX,smaato.net
+DOMAIN-SUFFIX,chartboost.com
+DOMAIN-SUFFIX,fyber.com
+DOMAIN-SUFFIX,inner-active.mobi
+DOMAIN-SUFFIX,tapjoyads.com
+DOMAIN-SUFFIX,adcolony.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,criteo.net
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,casalemedia.com
+DOMAIN-SUFFIX,taboola.com
+DOMAIN-SUFFIX,outbrain.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.reddit.com
+DOMAIN-SUFFIX,ads.pinterest.com
+# 6. 阿里系 AMDC / HTTPDNS 防绕过补漏（拦截 106.11.25.x:80 等新 IP 调度与备用解析，防止闲鱼/淘宝绕过 MITM）
+URL-REGEX,"^https?:\/\/[^\/]+\/amdc\/mobileDispatch",REJECT
+DOMAIN,amdc.m.taobao.com
+DOMAIN,amdc.m.goofish.com
+DOMAIN,umc.danuoyi.alicdn.com
+# 7. 已装去广告插件 MITM 核心 API 域禁用 QUIC（强制降级 TCP HTTPS 让重写生效，不动音视频/图片 CDN）
+AND,((PROTOCOL,QUIC),(DOMAIN,acs.m.goofish.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,g-acs.m.goofish.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,acs.m.taobao.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,guide-acs.m.taobao.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,api.m.jd.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,m5.amap.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,m5-zb.amap.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,ai.amap.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,info.amap.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,ccsp-egmas.sf-express.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,ucmp.sf-express.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,ad.12306.cn)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,mobile.12306.cn)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,app.5eplay.com)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN,mp.weixin.qq.com)),REJECT

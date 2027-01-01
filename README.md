@@ -9,6 +9,7 @@ Wild 自用代理配置。Loon 插件在 `plugins/`、规则在 `rules/`，Clash
 | YouTube去广告 | https://raw.githubusercontent.com/yewild/Proxy/main/plugins/youtube.plugin |
 | AI | https://raw.githubusercontent.com/yewild/Proxy/main/rules/ai.lsr |
 | YouTube | https://raw.githubusercontent.com/yewild/Proxy/main/rules/youtube.lsr |
+| General Ads | https://raw.githubusercontent.com/yewild/Proxy/main/rules/general-ads.lsr |
 | Apple | https://raw.githubusercontent.com/yewild/Proxy/main/rules/apple.lsr |
 | APNs | https://raw.githubusercontent.com/yewild/Proxy/main/rules/apns.lsr |
 | ByteDance Ads | https://raw.githubusercontent.com/yewild/Proxy/main/rules/bytedance-ads.lsr |
