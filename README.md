@@ -11,9 +11,8 @@ Wild 自用代理配置。Loon 插件在 `plugins/`、规则在 `rules/`，Clash
 | YouTube | https://raw.githubusercontent.com/yewild/Proxy/main/rules/youtube.lsr |
 | Apple | https://raw.githubusercontent.com/yewild/Proxy/main/rules/apple.lsr |
 | APNs | https://raw.githubusercontent.com/yewild/Proxy/main/rules/apns.lsr |
-| ByteDance Ads | https://raw.githubusercontent.com/yewild/Proxy/main/rules/bytedance-ads.lsr |
 
-规则策略在 Loon 远程规则处设置：AI（Claude/OpenAI/Gemini/Muse）走 AI 组，YouTube 走 YouTube 组，Apple 走 DIRECT，APNs 走 Apple Push 组且排在 Apple 前面，ByteDance Ads 走 REJECT。
+规则策略在 Loon 远程规则处设置：AI（Claude/OpenAI/Gemini/Muse）走 AI 组，YouTube 走 YouTube 组，Apple 走 DIRECT，APNs 走 Apple Push 组且排在 Apple 前面。
 来源：kiki0-zz/QX_rules 与原可莉规则对照整合，代码与规则为自维护。
 
 ## 图标
