@@ -10,6 +10,8 @@ DOMAIN,report.meituan.com,REJECT
 DOMAIN,analytics.meituan.net,REJECT
 DOMAIN,wmlog.meituan.com,REJECT
 DOMAIN,al-log.d.meituan.net,REJECT
+DOMAIN,ad.e.waimai.sankuai.com,REJECT
+DOMAIN,mads.meituan.com,REJECT
 DOMAIN-SUFFIX,meituan.com,DIRECT
 DOMAIN-SUFFIX,meituan.net,DIRECT
 
