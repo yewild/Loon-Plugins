@@ -7,6 +7,7 @@
 
 [Rule]
 DOMAIN,ma-adx.ctrip.com,REJECT
+DOMAIN-SUFFIX,ctrip.com,DIRECT
 
 [Rewrite]
 ^https?:\/\/m\.ctrip\.com\/restapi\/soa2\/13916\/(sc)?json\/tripAds url reject-dict
